@@ -574,7 +574,7 @@
     "picks": 8,
     "trainers": 6,
     "staked": 0.7,
-    "pending": 5
+    "pending": 3
   },
   "races": [
     {
@@ -634,8 +634,8 @@
           "place_pct": "78.3%",
           "pl": 6.1,
           "today": 2,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 10,
           "stake": 0.1
         }
       ]
@@ -669,8 +669,8 @@
           "place_pct": "75.0%",
           "pl": 4.0,
           "today": 2,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.1
         }
       ]
@@ -734,8 +734,8 @@
   ],
   "bank": {
     "open": 10.0,
-    "now": 9.8,
-    "pl": -0.2,
+    "now": 9.6,
+    "pl": -0.4,
     "start": "2026-12-06",
     "start_amt": 10.0
   }
