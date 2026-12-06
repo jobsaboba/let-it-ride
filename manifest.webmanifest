@@ -1,0 +1,14 @@
+{
+  "name": "Let It Ride — In-Form Trainers",
+  "short_name": "Let It Ride",
+  "description": "Every runner today whose trainer is in profit over the last 14 days and has runners today.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#04140c",
+  "theme_color": "#04140c",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
