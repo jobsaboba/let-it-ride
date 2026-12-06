@@ -1,11 +1,12 @@
 {
   "date": "2026-12-06",
-  "generated": "2026-12-06T06:13:50+00:00",
+  "generated": "2026-12-06T06:22:56+00:00",
   "source": "proformracing.com",
   "race_source": "sportinglife.com ABC Guide",
   "proform_updated": "6 December 2026 at 06:07",
   "proform_updated_date": "2026-12-06",
   "proform_stale": false,
+  "abc_missing": false,
   "rule": {
     "window_days": 14,
     "pl_min": 0.0,
