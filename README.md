@@ -1,5 +1,7 @@
 # Let It Ride — in-form trainers in profit
 
+**App:** https://jobsaboba.github.io/let-it-ride/
+
 Today's card, race by race: every runner whose trainer is in the
 **last-14-days table** on
 [Proform Racing's Trainers in Form](https://www.proformracing.com/trainers-in-form)
