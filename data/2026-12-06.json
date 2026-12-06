@@ -573,8 +573,8 @@
     "races": 6,
     "picks": 8,
     "trainers": 6,
-    "staked": 0.8,
-    "pending": 8
+    "staked": 0.7,
+    "pending": 6
   },
   "races": [
     {
@@ -592,8 +592,8 @@
           "place_pct": "78.3%",
           "pl": 6.1,
           "today": 2,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.1
         }
       ]
@@ -655,9 +655,9 @@
           "place_pct": "42.9%",
           "pl": 5.5,
           "today": 1,
-          "res": "",
+          "res": "NR",
           "pos": 0,
-          "stake": 0.1
+          "stake": null
         },
         {
           "horse": "La Luna Artista",
@@ -734,8 +734,8 @@
   ],
   "bank": {
     "open": 10.0,
-    "now": 10.0,
-    "pl": 0.0,
+    "now": 9.9,
+    "pl": -0.1,
     "start": "2026-12-06",
     "start_amt": 10.0
   }
