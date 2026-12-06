@@ -1,7 +1,7 @@
 {
   "name": "Let It Ride — In-Form Trainers",
   "short_name": "Let It Ride",
-  "description": "Every runner today whose trainer is in profit over the last 14 days and has runners today.",
+  "description": "Every runner today whose trainer is in profit over the last 14 days or has a 33%+ strike rate from 2+ wins.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

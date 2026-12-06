@@ -1,21 +1,26 @@
-# Let It Ride — in-form trainers in profit
+# Let It Ride — in-profit and 33%+ trainers
 
 **App:** https://jobsaboba.github.io/let-it-ride/
 
-Today's card, race by race: every runner whose trainer is in the
-**last-14-days table** on
+Today's card, race by race: every runner whose trainer is either **in
+profit over the last 14 days** on
 [Proform Racing's Trainers in Form](https://www.proformracing.com/trainers-in-form)
-with a **positive £1 level-stakes P/L at SP** and at least one **runner
-today**.
+or has a **33%+ strike rate from at least 2 wins** on
+[HorseRacing.net's Hot Trainers](https://www.horseracing.net/stats) —
+and has at least one **runner today**.
 
 - **Source of the yards** — Proform Racing / RaceMetrics' free
   "Trainers in Form" page: last 14 days, minimum 3 runs, wins, win %,
-  placed, place %, £1 P/L (SP) and the Today column.
+  placed, place %, £1 P/L (SP) and the Today column. **Plus**
+  HorseRacing.net's Hot Trainers table: best strike rate from at least
+  2 wins in the last 14 days. Any yard above 33% is included, which
+  catches small stables Proform's top-40 table misses — e.g. Adam Nicol,
+  2 wins from 6 (33.3%). The two lists are merged and de-duplicated.
 - **Source of the entries** — [Sporting Life's ABC Guide](https://www.sportinglife.com/racing/abc-guide/today/trainers)
   for today: every entry those trainers have, with the morning price.
 - **Every qualifying runner is imported** — all races, no field-size
-  cut. If the yard is in profit and has a runner, that runner is on the
-  list.
+  cut. If the yard is in profit or 33%+ and has a runner, that runner is
+  on the list.
 - **Date strip starts 6 Dec 2026** — today's tab is always there and one
   tab is added per day; every day from here on keeps its picks, prices
   and settled results.

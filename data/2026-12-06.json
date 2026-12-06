@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "generated": "2026-12-06T06:22:56+00:00",
-  "source": "proformracing.com",
+  "source": "proformracing.com + horseracing.net",
   "race_source": "sportinglife.com ABC Guide",
   "proform_updated": "6 December 2026 at 06:07",
   "proform_updated_date": "2026-12-06",
@@ -11,7 +11,9 @@
     "window_days": 14,
     "pl_min": 0.0,
     "runners_today": true,
-    "stake_pct": 0.01
+    "stake_pct": 0.01,
+    "hrn_min_wins": 2,
+    "hrn_sr_gt": 0.33
   },
   "hot_trainers": [
     {
@@ -506,7 +508,21 @@
       "placed": 6,
       "place_pct": "75.0%",
       "pl": 4.0,
-      "today": 2
+      "today": 2,
+      "sources": [
+        "proform",
+        "hrn"
+      ],
+      "hrn": {
+        "trainer": "Jane Williams",
+        "profile": "https://www.horseracing.net/trainers/jane-williams",
+        "wins": 3,
+        "runs": 8,
+        "sr": 0.375,
+        "win_pct": "38%",
+        "win_pct_num": 37.5
+      },
+      "win_pct_num": 37.5
     },
     {
       "rank": 5,
@@ -518,7 +534,37 @@
       "placed": 18,
       "place_pct": "78.3%",
       "pl": 6.1,
-      "today": 2
+      "today": 2,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 34.8
+    },
+    {
+      "rank": null,
+      "trainer": "Adam Nicol",
+      "profile": "https://www.horseracing.net/trainers/adam-nicol",
+      "runs": 6,
+      "wins": 2,
+      "win_pct": "33%",
+      "win_pct_num": 33.3,
+      "placed": null,
+      "place_pct": "",
+      "pl": null,
+      "today": 2,
+      "sources": [
+        "hrn"
+      ],
+      "hrn": {
+        "trainer": "Adam Nicol",
+        "profile": "https://www.horseracing.net/trainers/adam-nicol",
+        "wins": 2,
+        "runs": 6,
+        "sr": 0.3333,
+        "win_pct": "33%",
+        "win_pct_num": 33.3
+      }
     },
     {
       "rank": 34,
@@ -530,7 +576,12 @@
       "placed": 3,
       "place_pct": "30.0%",
       "pl": 50.5,
-      "today": 1
+      "today": 1,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 30.0
     },
     {
       "rank": 21,
@@ -542,7 +593,12 @@
       "placed": 13,
       "place_pct": "61.9%",
       "pl": 1.08,
-      "today": 1
+      "today": 1,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 19.0
     },
     {
       "rank": 22,
@@ -554,7 +610,12 @@
       "placed": 9,
       "place_pct": "42.9%",
       "pl": 5.5,
-      "today": 1
+      "today": 1,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 19.0
     },
     {
       "rank": 23,
@@ -566,14 +627,19 @@
       "placed": 14,
       "place_pct": "56.0%",
       "pl": 7.33,
-      "today": 1
+      "today": 1,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 16.0
     }
   ],
   "counts": {
-    "races": 6,
-    "picks": 8,
-    "trainers": 6,
-    "staked": 0.7,
+    "races": 7,
+    "picks": 10,
+    "trainers": 7,
+    "staked": 0.9,
     "pending": 0
   },
   "races": [
@@ -592,6 +658,43 @@
           "place_pct": "78.3%",
           "pl": 6.1,
           "today": 2,
+          "res": "PLACE",
+          "pos": 2,
+          "stake": 0.1,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null
+        }
+      ]
+    },
+    {
+      "time": "13:10",
+      "meeting": "Kelso",
+      "n": 16,
+      "picks": [
+        {
+          "horse": "Evaluation",
+          "odds": "8/1",
+          "trainer": "Adam Nicol",
+          "wins": 2,
+          "runs": 6,
+          "win_pct": "33%",
+          "place_pct": "",
+          "pl": null,
+          "today": 2,
+          "sources": [
+            "hrn"
+          ],
+          "hrn": {
+            "trainer": "Adam Nicol",
+            "profile": "https://www.horseracing.net/trainers/adam-nicol",
+            "wins": 2,
+            "runs": 6,
+            "sr": 0.3333,
+            "win_pct": "33%",
+            "win_pct_num": 33.3
+          },
           "res": "PLACE",
           "pos": 2,
           "stake": 0.1
@@ -615,7 +718,11 @@
           "today": 1,
           "res": "PLACE",
           "pos": 3,
-          "stake": 0.1
+          "stake": 0.1,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null
         }
       ]
     },
@@ -636,6 +743,36 @@
           "today": 2,
           "res": "LOSE",
           "pos": 10,
+          "stake": 0.1,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null
+        },
+        {
+          "horse": "Wise Eagle",
+          "odds": "14/1",
+          "trainer": "Adam Nicol",
+          "wins": 2,
+          "runs": 6,
+          "win_pct": "33%",
+          "place_pct": "",
+          "pl": null,
+          "today": 2,
+          "sources": [
+            "hrn"
+          ],
+          "hrn": {
+            "trainer": "Adam Nicol",
+            "profile": "https://www.horseracing.net/trainers/adam-nicol",
+            "wins": 2,
+            "runs": 6,
+            "sr": 0.3333,
+            "win_pct": "33%",
+            "win_pct_num": 33.3
+          },
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.1
         }
       ]
@@ -657,7 +794,11 @@
           "today": 1,
           "res": "NR",
           "pos": 0,
-          "stake": null
+          "stake": null,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null
         },
         {
           "horse": "La Luna Artista",
@@ -671,7 +812,20 @@
           "today": 2,
           "res": "LOSE",
           "pos": 5,
-          "stake": 0.1
+          "stake": 0.1,
+          "sources": [
+            "proform",
+            "hrn"
+          ],
+          "hrn": {
+            "trainer": "Jane Williams",
+            "profile": "https://www.horseracing.net/trainers/jane-williams",
+            "wins": 3,
+            "runs": 8,
+            "sr": 0.375,
+            "win_pct": "38%",
+            "win_pct_num": 37.5
+          }
         }
       ]
     },
@@ -692,7 +846,11 @@
           "today": 1,
           "res": "LOSE",
           "pos": 6,
-          "stake": 0.1
+          "stake": 0.1,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null
         },
         {
           "horse": "Saint Segal",
@@ -706,7 +864,20 @@
           "today": 2,
           "res": "LOSE",
           "pos": 4,
-          "stake": 0.1
+          "stake": 0.1,
+          "sources": [
+            "proform",
+            "hrn"
+          ],
+          "hrn": {
+            "trainer": "Jane Williams",
+            "profile": "https://www.horseracing.net/trainers/jane-williams",
+            "wins": 3,
+            "runs": 8,
+            "sr": 0.375,
+            "win_pct": "38%",
+            "win_pct_num": 37.5
+          }
         }
       ]
     },
@@ -727,16 +898,43 @@
           "today": 1,
           "res": "PLACE",
           "pos": 2,
-          "stake": 0.1
+          "stake": 0.1,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null
         }
       ]
     }
   ],
   "bank": {
     "open": 10.0,
-    "now": 9.3,
-    "pl": -0.7,
+    "now": 10.6,
+    "pl": 0.6,
     "start": "2026-12-06",
     "start_amt": 10.0
-  }
+  },
+  "hrn_missing": false,
+  "hrn_url": "https://www.horseracing.net/stats",
+  "hrn_hot": [
+    {
+      "trainer": "Jane Williams",
+      "profile": "https://www.horseracing.net/trainers/jane-williams",
+      "wins": 3,
+      "runs": 8,
+      "sr": 0.375,
+      "win_pct": "38%",
+      "win_pct_num": 37.5
+    },
+    {
+      "trainer": "Adam Nicol",
+      "profile": "https://www.horseracing.net/trainers/adam-nicol",
+      "wins": 2,
+      "runs": 6,
+      "sr": 0.3333,
+      "win_pct": "33%",
+      "win_pct_num": 33.3
+    }
+  ],
+  "hrn_checked": "2026-12-06T18:12:39+00:00"
 }

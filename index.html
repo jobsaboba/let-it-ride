@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Let It Ride">
-<title>Let It Ride — in-form trainers in profit</title>
+<title>Let It Ride — in-profit &amp; 33%+ trainers</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -92,6 +92,8 @@
   .stk{font-size:.6rem; font-weight:900; padding:2px 7px; border-radius:999px;
     background:#0a2a1b; border:1px solid #276045; color:var(--acc2); white-space:nowrap}
   .stk.noodds{color:var(--dim); border-color:var(--line); background:var(--panel)}
+  .hot33{font-size:.6rem; font-weight:900; padding:2px 7px; border-radius:999px;
+    background:#3b2504; border:1px solid #a16207; color:#fbbf24; white-space:nowrap}
 
   .rtag{font-size:.6rem; font-weight:900; padding:2px 7px; border-radius:999px; white-space:nowrap; margin-left:auto}
   .rtag.win{background:#14532d; color:#4ade80}
@@ -116,7 +118,7 @@
 <header>
   <div class="brandwrap">
     <img class="logo" src="icons/icon-192.png" alt="Let It Ride">
-    <div class="brand">Let It Ride<small>in-form trainers in profit<br>every runner today</small></div>
+    <div class="brand">Let It Ride<small>in profit or 33%+<br>every runner today</small></div>
   </div>
   <div class="topbtns">
     <span class="dchip" id="dchip">—</span>
@@ -140,7 +142,8 @@
 <div id="races"><div class="none">loading…</div></div>
 
 <footer>
-  trainers in form: <b>proformracing.com</b> — last 14 days, in profit, runners today · entries: <b>Sporting Life ABC Guide</b><br>
+  trainer form: <b>proformracing.com</b> — in profit, last 14 days · <b>horseracing.net</b> — 33%+ strike, 2+ wins, last 14 days<br>
+  entries: <b>Sporting Life ABC Guide</b> · every qualifying runner, every race<br>
   results settle through the afternoon — <span style="color:#4ade80;font-weight:800">won</span> ·
   <span style="color:#fbbf24;font-weight:800">placed</span> · <span style="color:#fca5a5;font-weight:800">lost</span> ·
   <span style="color:#9ca3af;font-weight:800">non-runner</span><br>
@@ -187,9 +190,11 @@ function render(d){
 
   const c = j.counts || {};
   const hot = (c.picks || 0) > 0;
-  const src = j.source === "proformracing.com" ? "proformracing.com ✓" : "trainer form";
+  const hasPro = (j.hot_trainers || []).length > 0;
+  const hasHrn = (j.hrn_hot || []).length > 0;
   document.getElementById("chips").innerHTML =
-    `<span class="chip hot">${src}</span>` +
+    (hasPro ? `<span class="chip hot">Proform profit ✓</span>` : "") +
+    (hasHrn ? `<span class="chip hot">33%+ hot list ✓</span>` : "") +
     (j.race_source ? `<span class="chip">Sporting Life ABC ✓</span>` : "") + (hot
     ? `<span class="chip">${c.races} races</span>` +
       `<span class="chip">${c.picks} horses</span>` +
@@ -200,8 +205,12 @@ function render(d){
   document.getElementById("yards").innerHTML = quals.map(q => `
     <div class="yard">
       <b>${esc(q.trainer)}</b>
-      <span class="${q.pl >= 0 ? "up" : "dn"}">${money(q.pl)}</span>
+      ${q.pl != null
+        ? `<span class="${q.pl >= 0 ? "up" : "dn"}">${money(q.pl)}</span>`
+        : `<span class="hot33">33%+</span>`}
       · ${q.wins}/${q.runs} · ${esc(q.win_pct)}
+      ${(q.sources || []).includes("hrn") && q.pl != null
+        ? `<span class="hot33">HOT</span>` : ""}
       <span class="cnt">${q.today} today</span>
     </div>`).join("");
 
@@ -214,7 +223,7 @@ function render(d){
   const box = document.getElementById("races");
   const races = j.races || [];
   if (!races.length){
-    box.innerHTML = `<div class="none">no in-form trainer in profit has a runner today</div>`;
+    box.innerHTML = `<div class="none">no in-profit or 33%+ trainer has a runner today</div>`;
     return;
   }
   box.innerHTML = races.map(rc => `
@@ -230,7 +239,8 @@ function render(d){
         <div class="top"><b>${esc(p.horse)}</b>${p.odds ? `<span class="odds">${esc(p.odds)}</span>` : ""}${rtag(p) ? `<span class="rtag ${rcls(p)}">${rtag(p)}</span>` : ""}</div>
         <div class="sub">${esc(p.trainer)}
           <span class="sr" title="wins from runs, last 14 days">${srText(p)}</span>
-          <span class="${p.pl >= 0 ? "plpos" : "plneg"}" title="£1 level stakes at SP, last 14 days">${money(p.pl)}</span>
+          ${p.pl != null ? `<span class="${p.pl >= 0 ? "plpos" : "plneg"}" title="£1 level stakes at SP, last 14 days">${money(p.pl)}</span>` : ""}
+          ${(p.sources || []).includes("hrn") ? `<span class="hot33" title="HorseRacing.net: 33%+ strike from 2+ wins, last 14 days">33%+</span>` : ""}
           ${p.today ? `<span class="sr">${p.today} today</span>` : ""}
           ${j.bank ? (p.stake != null ? `<span class="stk">£${p.stake.toFixed(2)}</span>` : `<span class="stk noodds">${p.res === "NR" ? "no stake" : "no odds"}</span>`) : ""}
         </div>
