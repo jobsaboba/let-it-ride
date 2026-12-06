@@ -245,7 +245,11 @@ function dayStrip(){
     return `<button class="day" data-d="${d}">${d.slice(5)}${hot ? '<span class="dot"></span>' : ""}</button>`;
   }).join("");
   el.querySelectorAll(".day").forEach(b =>
-    b.addEventListener("click", () => { CURRENT = b.dataset.d; render(CURRENT); }));
+    b.addEventListener("click", async () => {
+      CURRENT = b.dataset.d;
+      try { await getDay(CURRENT); } catch(e){}
+      render(CURRENT);
+    }));
 }
 
 async function load(){
