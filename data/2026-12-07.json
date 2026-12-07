@@ -784,7 +784,7 @@
     "picks": 26,
     "trainers": 11,
     "staked": 2.75,
-    "pending": 12
+    "pending": 9
   },
   "races": [
     {
@@ -1274,8 +1274,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.11
         },
         {
@@ -1292,8 +1292,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.11
         },
         {
@@ -1328,8 +1328,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 9,
           "stake": 0.11
         }
       ]
@@ -1432,8 +1432,8 @@
   ],
   "bank": {
     "open": 10.6,
-    "now": 11.03,
-    "pl": 0.43,
+    "now": 11.47,
+    "pl": 0.87,
     "start": "2026-12-06",
     "start_amt": 10.0
   }
