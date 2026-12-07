@@ -783,8 +783,8 @@
     "races": 15,
     "picks": 26,
     "trainers": 11,
-    "staked": 2.86,
-    "pending": 26
+    "staked": 2.75,
+    "pending": 22
   },
   "races": [
     {
@@ -806,8 +806,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.11
         },
         {
@@ -824,8 +824,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.11
         }
       ]
@@ -858,8 +858,8 @@
             "win_pct": "38%",
             "win_pct_num": 37.5
           },
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.11
         }
       ]
@@ -1310,9 +1310,9 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "NR",
           "pos": 0,
-          "stake": 0.11
+          "stake": null
         },
         {
           "horse": "This Farh",
@@ -1432,8 +1432,8 @@
   ],
   "bank": {
     "open": 10.6,
-    "now": 10.6,
-    "pl": 0.0,
+    "now": 10.48,
+    "pl": -0.12,
     "start": "2026-12-06",
     "start_amt": 10.0
   }
