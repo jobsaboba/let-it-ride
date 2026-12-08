@@ -800,7 +800,7 @@
     "bets": 33,
     "trainers": 11,
     "staked": 3.96,
-    "pending": 8,
+    "pending": 6,
     "non_runners": 2
   },
   "races": [
@@ -1599,8 +1599,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.12,
           "places": 3,
           "place_fraction": 0.25
@@ -1627,8 +1627,8 @@
             "win_pct": "38%",
             "win_pct_num": 37.5
           },
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.12,
           "places": 3,
           "place_fraction": 0.25
