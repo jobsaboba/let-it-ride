@@ -797,9 +797,11 @@
   "counts": {
     "races": 20,
     "picks": 35,
+    "bets": 35,
     "trainers": 12,
-    "staked": 3.5,
-    "pending": 35
+    "staked": 4.2,
+    "pending": 32,
+    "non_runners": 0
   },
   "races": [
     {
@@ -821,9 +823,11 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
-          "stake": 0.1
+          "res": "LOSE",
+          "pos": 5,
+          "stake": 0.12,
+          "places": 2,
+          "place_fraction": 0.25
         },
         {
           "horse": "Romany King",
@@ -848,9 +852,11 @@
             "win_pct": "45%",
             "win_pct_num": 45.5
           },
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 2,
+          "place_fraction": 0.25
         },
         {
           "horse": "Koenigsstern",
@@ -874,11 +880,17 @@
             "win_pct": "50%",
             "win_pct_num": 50.0
           },
-          "res": "",
-          "pos": 0,
-          "stake": 0.1
+          "res": "PLACE",
+          "pos": 2,
+          "stake": 0.12,
+          "places": 2,
+          "place_fraction": 0.25
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 2,
+      "place_fraction": 0.25,
+      "place_source": "abc"
     },
     {
       "time": "13:25",
@@ -901,7 +913,9 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 4,
+          "place_fraction": 0.2
         },
         {
           "horse": "Tam Lin",
@@ -919,9 +933,15 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 4,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 4,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "13:45",
@@ -944,7 +964,9 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         },
         {
           "horse": "Safari",
@@ -970,9 +992,15 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": false,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "13:55",
@@ -995,7 +1023,9 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         },
         {
           "horse": "Cayman Tai",
@@ -1013,9 +1043,15 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "14:17",
@@ -1046,9 +1082,15 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "14:52",
@@ -1079,9 +1121,15 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 2,
+          "place_fraction": 0.25
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 2,
+      "place_fraction": 0.25,
+      "place_source": "abc"
     },
     {
       "time": "15:05",
@@ -1104,9 +1152,15 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "15:27",
@@ -1129,7 +1183,9 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 4,
+          "place_fraction": 0.2
         },
         {
           "horse": "Flimsy Nosebag",
@@ -1155,9 +1211,15 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 4,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 4,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "15:40",
@@ -1180,9 +1242,15 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 2,
+          "place_fraction": 0.25
         }
-      ]
+      ],
+      "handicap": false,
+      "places": 2,
+      "place_fraction": 0.25,
+      "place_source": "abc"
     },
     {
       "time": "16:45",
@@ -1205,7 +1273,9 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         },
         {
           "horse": "Listening In",
@@ -1231,9 +1301,15 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": false,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "17:00",
@@ -1256,9 +1332,15 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "17:15",
@@ -1289,9 +1371,15 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "17:30",
@@ -1323,7 +1411,9 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         },
         {
           "horse": "Aintnostoppinusnow",
@@ -1341,7 +1431,9 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         },
         {
           "horse": "Clueisinthetitle",
@@ -1359,9 +1451,15 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": false,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "17:45",
@@ -1384,9 +1482,15 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 4,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 4,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "18:00",
@@ -1418,7 +1522,9 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 2,
+          "place_fraction": 0.25
         },
         {
           "horse": "Jaijai",
@@ -1436,7 +1542,9 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 2,
+          "place_fraction": 0.25
         },
         {
           "horse": "Cornichon",
@@ -1462,9 +1570,15 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 2,
+          "place_fraction": 0.25
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 2,
+      "place_fraction": 0.25,
+      "place_source": "abc"
     },
     {
       "time": "18:30",
@@ -1487,7 +1601,9 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.25
         },
         {
           "horse": "Palms Oasis",
@@ -1513,9 +1629,15 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.25
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.25,
+      "place_source": "abc"
     },
     {
       "time": "19:00",
@@ -1538,7 +1660,9 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 4,
+          "place_fraction": 0.2
         },
         {
           "horse": "Jamie Sommers",
@@ -1556,9 +1680,15 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 4,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 4,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "19:30",
@@ -1590,7 +1720,9 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 4,
+          "place_fraction": 0.2
         },
         {
           "horse": "Studious",
@@ -1608,9 +1740,15 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 4,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 4,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "20:00",
@@ -1642,7 +1780,9 @@
           },
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         },
         {
           "horse": "Lipsink",
@@ -1660,9 +1800,15 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 3,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     },
     {
       "time": "20:30",
@@ -1685,16 +1831,23 @@
           "hrn": null,
           "res": "",
           "pos": 0,
-          "stake": 0.1
+          "stake": 0.12,
+          "places": 4,
+          "place_fraction": 0.2
         }
-      ]
+      ],
+      "handicap": true,
+      "places": 4,
+      "place_fraction": 0.2,
+      "place_source": "abc"
     }
   ],
   "bank": {
-    "open": 10.48,
-    "now": 10.48,
-    "pl": 0.0,
+    "open": 11.85,
+    "now": 11.71,
+    "pl": -0.14,
     "start": "2026-12-06",
-    "start_amt": 10.0
+    "start_amt": 10.0,
+    "mode": "place-only"
   }
 }
