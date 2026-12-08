@@ -33,7 +33,10 @@ and has at least one **runner today**.
   the next day — the same tally the 33% app uses.
 - **Morning publish at 05:00**, with a 06:15 freshness pass because
   Proform refreshes its own trainer table around 06:07. Results then
-  settle through the afternoon with the rest of the family apps.
+  settle through the afternoon from the family's full-racing store —
+  and straight from Sporting Life's per-race result pages whenever a
+  store racecard missed its result (the morning card can time out and
+  leave the store unsettled).
 - If a source can't be reached, the cached page is used and the day is
   labelled; the app never silently empties a published day.
 
