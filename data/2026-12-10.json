@@ -771,7 +771,7 @@
     "bets": 34,
     "trainers": 12,
     "staked": 3.4,
-    "pending": 23,
+    "pending": 19,
     "non_runners": 0
   },
   "races": [
@@ -1137,8 +1137,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.1,
           "places": 2,
           "place_fraction": 0.25
@@ -1170,8 +1170,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.1,
           "places": 2,
           "place_fraction": 0.25
@@ -1203,8 +1203,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.1,
           "places": 3,
           "place_fraction": 0.2
@@ -1223,8 +1223,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.1,
           "places": 3,
           "place_fraction": 0.2
