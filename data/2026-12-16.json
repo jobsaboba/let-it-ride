@@ -991,11 +991,11 @@
   "counts": {
     "races": 26,
     "picks": 42,
-    "bets": 42,
-    "trainers": 20,
-    "staked": 2.94,
-    "pending": 42,
-    "non_runners": 0
+    "bets": 40,
+    "trainers": 19,
+    "staked": 2.8,
+    "pending": 35,
+    "non_runners": 2
   },
   "races": [
     {
@@ -1023,8 +1023,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.07,
           "places": 3,
           "place_fraction": 0.2
@@ -1043,8 +1043,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.07,
           "places": 3,
           "place_fraction": 0.2
@@ -1076,8 +1076,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.07,
           "places": 2,
           "place_fraction": 0.25
@@ -1109,8 +1109,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.07,
           "places": 3,
           "place_fraction": 0.2
@@ -1137,7 +1137,7 @@
             "win_pct": "50%",
             "win_pct_num": 50.0
           },
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.07,
           "places": 3,
@@ -2189,9 +2189,9 @@
             "win_pct": "40%",
             "win_pct_num": 40.0
           },
-          "res": "",
+          "res": "NR",
           "pos": 0,
-          "stake": 0.07,
+          "stake": null,
           "places": 3,
           "place_fraction": 0.2
         }
@@ -2242,9 +2242,9 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "NR",
           "pos": 0,
-          "stake": 0.07,
+          "stake": null,
           "places": 4,
           "place_fraction": 0.2
         },
@@ -2273,8 +2273,8 @@
   ],
   "bank": {
     "open": 7.14,
-    "now": 7.14,
-    "pl": 0.0,
+    "now": 6.97,
+    "pl": -0.17,
     "start": "2026-12-06",
     "start_amt": 10.0,
     "mode": "place-only"
