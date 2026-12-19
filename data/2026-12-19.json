@@ -1,0 +1,1816 @@
+{
+  "date": "2026-12-19",
+  "generated": "2026-12-19T05:00:06+00:00",
+  "source": "proformracing.com + horseracing.net",
+  "race_source": "sportinglife.com ABC Guide + non-runners",
+  "proform_updated": "19 December 2026 at 04:46",
+  "proform_updated_date": "2026-12-19",
+  "proform_stale": false,
+  "abc_missing": false,
+  "hrn_missing": false,
+  "nr_missing": false,
+  "hrn_url": "https://www.horseracing.net/stats",
+  "rule": {
+    "window_days": 14,
+    "pl_min": 0.0,
+    "runners_today": true,
+    "stake_pct": 0.01,
+    "hrn_min_wins": 2,
+    "hrn_sr_gt": 0.33
+  },
+  "place_rule": {
+    "mode": "place-only",
+    "terms": "published ABC each-way terms where available, standard fallback",
+    "fallback": "2 places 1/4 (5-7); 3 places 1/5 (8+); 3 places 1/4 (12-15 hcp); 4 places 1/4 (16+ hcp)"
+  },
+  "hot_trainers": [
+    {
+      "rank": 1,
+      "trainer": "Dan Skelton",
+      "profile": "https://www.proformracing.com/trainer/7473/dan-skelton",
+      "runs": 93,
+      "wins": 18,
+      "win_pct": "19.4%",
+      "placed": 53,
+      "place_pct": "57.0%",
+      "pl": -42.24,
+      "today": 11
+    },
+    {
+      "rank": 2,
+      "trainer": "W P Mullins",
+      "profile": "https://www.proformracing.com/trainer/562/w-p-mullins",
+      "runs": 40,
+      "wins": 9,
+      "win_pct": "22.5%",
+      "placed": 25,
+      "place_pct": "62.5%",
+      "pl": -20.18,
+      "today": 4
+    },
+    {
+      "rank": 3,
+      "trainer": "Andrew Balding",
+      "profile": "https://www.proformracing.com/trainer/3511/andrew-balding",
+      "runs": 34,
+      "wins": 8,
+      "win_pct": "23.5%",
+      "placed": 23,
+      "place_pct": "67.6%",
+      "pl": 5.75,
+      "today": 3
+    },
+    {
+      "rank": 4,
+      "trainer": "Fergal O'Brien",
+      "profile": "https://www.proformracing.com/trainer/823/fergal-obrien",
+      "runs": 31,
+      "wins": 7,
+      "win_pct": "22.6%",
+      "placed": 16,
+      "place_pct": "51.6%",
+      "pl": -1.25,
+      "today": 3
+    },
+    {
+      "rank": 5,
+      "trainer": "James Owen",
+      "profile": "https://www.proformracing.com/trainer/3303/james-owen",
+      "runs": 36,
+      "wins": 7,
+      "win_pct": "19.4%",
+      "placed": 23,
+      "place_pct": "63.9%",
+      "pl": -12.35,
+      "today": 1
+    },
+    {
+      "rank": 6,
+      "trainer": "Michael Appleby",
+      "profile": "https://www.proformracing.com/trainer/3899/michael-appleby",
+      "runs": 29,
+      "wins": 6,
+      "win_pct": "20.7%",
+      "placed": 13,
+      "place_pct": "44.8%",
+      "pl": -5.64,
+      "today": 4
+    },
+    {
+      "rank": 7,
+      "trainer": "Olly Murphy",
+      "profile": "https://www.proformracing.com/trainer/8398/olly-murphy",
+      "runs": 36,
+      "wins": 6,
+      "win_pct": "16.7%",
+      "placed": 22,
+      "place_pct": "61.1%",
+      "pl": -12.36,
+      "today": 10
+    },
+    {
+      "rank": 8,
+      "trainer": "Gordon Elliott",
+      "profile": "https://www.proformracing.com/trainer/4456/gordon-elliott",
+      "runs": 63,
+      "wins": 6,
+      "win_pct": "9.5%",
+      "placed": 31,
+      "place_pct": "49.2%",
+      "pl": -21.85,
+      "today": 5
+    },
+    {
+      "rank": 9,
+      "trainer": "Sam England",
+      "profile": "https://www.proformracing.com/trainer/8217/sam-england",
+      "runs": 11,
+      "wins": 5,
+      "win_pct": "45.5%",
+      "placed": 7,
+      "place_pct": "63.6%",
+      "pl": 3.88,
+      "today": 2
+    },
+    {
+      "rank": 10,
+      "trainer": "Christian Williams",
+      "profile": "https://www.proformracing.com/trainer/8305/christian-williams",
+      "runs": 18,
+      "wins": 5,
+      "win_pct": "27.8%",
+      "placed": 6,
+      "place_pct": "33.3%",
+      "pl": 3.5,
+      "today": 0
+    },
+    {
+      "rank": 11,
+      "trainer": "Jamie Snowden",
+      "profile": "https://www.proformracing.com/trainer/5224/jamie-snowden",
+      "runs": 19,
+      "wins": 5,
+      "win_pct": "26.3%",
+      "placed": 15,
+      "place_pct": "78.9%",
+      "pl": -5.08,
+      "today": 0
+    },
+    {
+      "rank": 12,
+      "trainer": "Chris Gordon",
+      "profile": "https://www.proformracing.com/trainer/4882/chris-gordon",
+      "runs": 20,
+      "wins": 5,
+      "win_pct": "25.0%",
+      "placed": 11,
+      "place_pct": "55.0%",
+      "pl": 10.75,
+      "today": 1
+    },
+    {
+      "rank": 13,
+      "trainer": "Scott Dixon",
+      "profile": "https://www.proformracing.com/trainer/4193/scott-dixon",
+      "runs": 21,
+      "wins": 5,
+      "win_pct": "23.8%",
+      "placed": 10,
+      "place_pct": "47.6%",
+      "pl": 13.75,
+      "today": 5
+    },
+    {
+      "rank": 14,
+      "trainer": "Nigel Twiston-Davies",
+      "profile": "https://www.proformracing.com/trainer/64/nigel-twiston-davies",
+      "runs": 23,
+      "wins": 5,
+      "win_pct": "21.7%",
+      "placed": 17,
+      "place_pct": "73.9%",
+      "pl": -7.36,
+      "today": 4
+    },
+    {
+      "rank": 15,
+      "trainer": "Jennie Candlish",
+      "profile": "https://www.proformracing.com/trainer/4332/jennie-candlish",
+      "runs": 25,
+      "wins": 5,
+      "win_pct": "20.0%",
+      "placed": 11,
+      "place_pct": "44.0%",
+      "pl": -3.45,
+      "today": 2
+    },
+    {
+      "rank": 16,
+      "trainer": "Nicky Henderson",
+      "profile": "https://www.proformracing.com/trainer/85/nicky-henderson",
+      "runs": 26,
+      "wins": 5,
+      "win_pct": "19.2%",
+      "placed": 18,
+      "place_pct": "69.2%",
+      "pl": -10.68,
+      "today": 4
+    },
+    {
+      "rank": 17,
+      "trainer": "Tony Carroll",
+      "profile": "https://www.proformracing.com/trainer/164/tony-carroll",
+      "runs": 53,
+      "wins": 5,
+      "win_pct": "9.4%",
+      "placed": 20,
+      "place_pct": "37.7%",
+      "pl": -26.0,
+      "today": 3
+    },
+    {
+      "rank": 18,
+      "trainer": "John Gosden",
+      "profile": "https://www.proformracing.com/trainer/504/john-gosden",
+      "runs": 13,
+      "wins": 4,
+      "win_pct": "30.8%",
+      "placed": 9,
+      "place_pct": "69.2%",
+      "pl": -1.27,
+      "today": 4
+    },
+    {
+      "rank": 19,
+      "trainer": "Simon Crisford",
+      "profile": "https://www.proformracing.com/trainer/7859/simon-crisford",
+      "runs": 13,
+      "wins": 4,
+      "win_pct": "30.8%",
+      "placed": 8,
+      "place_pct": "61.5%",
+      "pl": 0.63,
+      "today": 0
+    },
+    {
+      "rank": 20,
+      "trainer": "Charlie Longsdon",
+      "profile": "https://www.proformracing.com/trainer/4618/charlie-longsdon",
+      "runs": 13,
+      "wins": 4,
+      "win_pct": "30.8%",
+      "placed": 7,
+      "place_pct": "53.8%",
+      "pl": 2.82,
+      "today": 0
+    },
+    {
+      "rank": 21,
+      "trainer": "Patrick Morris",
+      "profile": "https://www.proformracing.com/trainer/3540/patrick-morris",
+      "runs": 14,
+      "wins": 4,
+      "win_pct": "28.6%",
+      "placed": 9,
+      "place_pct": "64.3%",
+      "pl": 11.5,
+      "today": 4
+    },
+    {
+      "rank": 22,
+      "trainer": "Richard Fahey",
+      "profile": "https://www.proformracing.com/trainer/49/richard-fahey",
+      "runs": 14,
+      "wins": 4,
+      "win_pct": "28.6%",
+      "placed": 7,
+      "place_pct": "50.0%",
+      "pl": 2.03,
+      "today": 2
+    },
+    {
+      "rank": 23,
+      "trainer": "Nicky Richards",
+      "profile": "https://www.proformracing.com/trainer/212/nicky-richards",
+      "runs": 15,
+      "wins": 4,
+      "win_pct": "26.7%",
+      "placed": 8,
+      "place_pct": "53.3%",
+      "pl": 7.5,
+      "today": 2
+    },
+    {
+      "rank": 24,
+      "trainer": "Ben Pauling",
+      "profile": "https://www.proformracing.com/trainer/7477/ben-pauling",
+      "runs": 17,
+      "wins": 4,
+      "win_pct": "23.5%",
+      "placed": 7,
+      "place_pct": "41.2%",
+      "pl": -4.9,
+      "today": 7
+    },
+    {
+      "rank": 25,
+      "trainer": "Marco Botti",
+      "profile": "https://www.proformracing.com/trainer/4418/marco-botti",
+      "runs": 17,
+      "wins": 4,
+      "win_pct": "23.5%",
+      "placed": 11,
+      "place_pct": "64.7%",
+      "pl": 2.75,
+      "today": 1
+    },
+    {
+      "rank": 26,
+      "trainer": "Charlie Johnston",
+      "profile": "https://www.proformracing.com/trainer/8862/charlie-johnston",
+      "runs": 18,
+      "wins": 4,
+      "win_pct": "22.2%",
+      "placed": 8,
+      "place_pct": "44.4%",
+      "pl": 13.0,
+      "today": 4
+    },
+    {
+      "rank": 27,
+      "trainer": "Ollie Sangster",
+      "profile": "https://www.proformracing.com/trainer/8888/ollie-sangster",
+      "runs": 18,
+      "wins": 4,
+      "win_pct": "22.2%",
+      "placed": 7,
+      "place_pct": "38.9%",
+      "pl": 9.1,
+      "today": 0
+    },
+    {
+      "rank": 28,
+      "trainer": "Joseph Patrick O'Brien",
+      "profile": "https://www.proformracing.com/trainer/8164/joseph-patrick-obrien",
+      "runs": 19,
+      "wins": 4,
+      "win_pct": "21.1%",
+      "placed": 10,
+      "place_pct": "52.6%",
+      "pl": 8.87,
+      "today": 1
+    },
+    {
+      "rank": 29,
+      "trainer": "George Boughey",
+      "profile": "https://www.proformracing.com/trainer/8575/george-boughey",
+      "runs": 20,
+      "wins": 4,
+      "win_pct": "20.0%",
+      "placed": 13,
+      "place_pct": "65.0%",
+      "pl": -10.25,
+      "today": 1
+    },
+    {
+      "rank": 30,
+      "trainer": "Jamie and Josh Moore",
+      "profile": "https://www.proformracing.com/trainer/9170/jamie-and-josh-moore",
+      "runs": 22,
+      "wins": 4,
+      "win_pct": "18.2%",
+      "placed": 11,
+      "place_pct": "50.0%",
+      "pl": -4.37,
+      "today": 4
+    },
+    {
+      "rank": 31,
+      "trainer": "Neil Mulholland",
+      "profile": "https://www.proformracing.com/trainer/5090/neil-mulholland",
+      "runs": 34,
+      "wins": 4,
+      "win_pct": "11.8%",
+      "placed": 10,
+      "place_pct": "29.4%",
+      "pl": -19.17,
+      "today": 3
+    },
+    {
+      "rank": 32,
+      "trainer": "Robson Aguiar",
+      "profile": "https://www.proformracing.com/trainer/9086/robson-aguiar",
+      "runs": 6,
+      "wins": 3,
+      "win_pct": "50.0%",
+      "placed": 5,
+      "place_pct": "83.3%",
+      "pl": 3.94,
+      "today": 0
+    },
+    {
+      "rank": 33,
+      "trainer": "K R Burke",
+      "profile": "https://www.proformracing.com/trainer/257/k-r-burke",
+      "runs": 9,
+      "wins": 3,
+      "win_pct": "33.3%",
+      "placed": 7,
+      "place_pct": "77.8%",
+      "pl": 5.57,
+      "today": 2
+    },
+    {
+      "rank": 34,
+      "trainer": "Roger Varian",
+      "profile": "https://www.proformracing.com/trainer/6646/roger-varian",
+      "runs": 10,
+      "wins": 3,
+      "win_pct": "30.0%",
+      "placed": 8,
+      "place_pct": "80.0%",
+      "pl": -3.82,
+      "today": 2
+    },
+    {
+      "rank": 35,
+      "trainer": "William Haggas",
+      "profile": "https://www.proformracing.com/trainer/511/william-haggas",
+      "runs": 10,
+      "wins": 3,
+      "win_pct": "30.0%",
+      "placed": 7,
+      "place_pct": "70.0%",
+      "pl": -3.4,
+      "today": 1
+    },
+    {
+      "rank": 36,
+      "trainer": "Emmet Mullins",
+      "profile": "https://www.proformracing.com/trainer/7967/emmet-mullins",
+      "runs": 10,
+      "wins": 3,
+      "win_pct": "30.0%",
+      "placed": 5,
+      "place_pct": "50.0%",
+      "pl": 20.5,
+      "today": 3
+    },
+    {
+      "rank": 37,
+      "trainer": "Tom Symonds",
+      "profile": "https://www.proformracing.com/trainer/6821/tom-symonds",
+      "runs": 11,
+      "wins": 3,
+      "win_pct": "27.3%",
+      "placed": 5,
+      "place_pct": "45.5%",
+      "pl": 15.0,
+      "today": 2
+    },
+    {
+      "rank": 38,
+      "trainer": "Adam Nicol",
+      "profile": "https://www.proformracing.com/trainer/8638/adam-nicol",
+      "runs": 11,
+      "wins": 3,
+      "win_pct": "27.3%",
+      "placed": 6,
+      "place_pct": "54.5%",
+      "pl": 1.5,
+      "today": 0
+    },
+    {
+      "rank": 39,
+      "trainer": "Richard Hughes",
+      "profile": "https://www.proformracing.com/trainer/7991/richard-hughes",
+      "runs": 12,
+      "wins": 3,
+      "win_pct": "25.0%",
+      "placed": 8,
+      "place_pct": "66.7%",
+      "pl": -2.69,
+      "today": 0
+    },
+    {
+      "rank": 40,
+      "trainer": "Iain Jardine",
+      "profile": "https://www.proformracing.com/trainer/5414/iain-jardine",
+      "runs": 13,
+      "wins": 3,
+      "win_pct": "23.1%",
+      "placed": 7,
+      "place_pct": "53.8%",
+      "pl": -1.5,
+      "today": 0
+    }
+  ],
+  "hrn_hot": [
+    {
+      "trainer": "Ed Dunlop",
+      "profile": "https://www.horseracing.net/trainers/ed-dunlop",
+      "wins": 3,
+      "runs": 7,
+      "sr": 0.4286,
+      "win_pct": "43%",
+      "win_pct_num": 42.9
+    },
+    {
+      "trainer": "Sam England",
+      "profile": "https://www.horseracing.net/trainers/sam-england",
+      "wins": 5,
+      "runs": 13,
+      "sr": 0.3846,
+      "win_pct": "38%",
+      "win_pct_num": 38.5
+    },
+    {
+      "trainer": "K R Burke",
+      "profile": "https://www.horseracing.net/trainers/k-r-burke",
+      "wins": 4,
+      "runs": 11,
+      "sr": 0.3636,
+      "win_pct": "36%",
+      "win_pct_num": 36.4
+    }
+  ],
+  "qualifiers": [
+    {
+      "rank": 9,
+      "trainer": "Sam England",
+      "profile": "https://www.proformracing.com/trainer/8217/sam-england",
+      "runs": 11,
+      "wins": 5,
+      "win_pct": "45.5%",
+      "placed": 7,
+      "place_pct": "63.6%",
+      "pl": 3.88,
+      "today": 2,
+      "sources": [
+        "proform",
+        "hrn"
+      ],
+      "hrn": {
+        "trainer": "Sam England",
+        "profile": "https://www.horseracing.net/trainers/sam-england",
+        "wins": 5,
+        "runs": 13,
+        "sr": 0.3846,
+        "win_pct": "38%",
+        "win_pct_num": 38.5
+      },
+      "win_pct_num": 45.5
+    },
+    {
+      "rank": null,
+      "trainer": "Ed Dunlop",
+      "profile": "https://www.horseracing.net/trainers/ed-dunlop",
+      "runs": 7,
+      "wins": 3,
+      "win_pct": "43%",
+      "win_pct_num": 42.9,
+      "placed": null,
+      "place_pct": "",
+      "pl": null,
+      "today": 2,
+      "sources": [
+        "hrn"
+      ],
+      "hrn": {
+        "trainer": "Ed Dunlop",
+        "profile": "https://www.horseracing.net/trainers/ed-dunlop",
+        "wins": 3,
+        "runs": 7,
+        "sr": 0.4286,
+        "win_pct": "43%",
+        "win_pct_num": 42.9
+      }
+    },
+    {
+      "rank": 33,
+      "trainer": "K R Burke",
+      "profile": "https://www.proformracing.com/trainer/257/k-r-burke",
+      "runs": 9,
+      "wins": 3,
+      "win_pct": "33.3%",
+      "placed": 7,
+      "place_pct": "77.8%",
+      "pl": 5.57,
+      "today": 2,
+      "sources": [
+        "proform",
+        "hrn"
+      ],
+      "hrn": {
+        "trainer": "K R Burke",
+        "profile": "https://www.horseracing.net/trainers/k-r-burke",
+        "wins": 4,
+        "runs": 11,
+        "sr": 0.3636,
+        "win_pct": "36%",
+        "win_pct_num": 36.4
+      },
+      "win_pct_num": 33.3
+    },
+    {
+      "rank": 36,
+      "trainer": "Emmet Mullins",
+      "profile": "https://www.proformracing.com/trainer/7967/emmet-mullins",
+      "runs": 10,
+      "wins": 3,
+      "win_pct": "30.0%",
+      "placed": 5,
+      "place_pct": "50.0%",
+      "pl": 20.5,
+      "today": 3,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 30.0
+    },
+    {
+      "rank": 21,
+      "trainer": "Patrick Morris",
+      "profile": "https://www.proformracing.com/trainer/3540/patrick-morris",
+      "runs": 14,
+      "wins": 4,
+      "win_pct": "28.6%",
+      "placed": 9,
+      "place_pct": "64.3%",
+      "pl": 11.5,
+      "today": 4,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 28.6
+    },
+    {
+      "rank": 22,
+      "trainer": "Richard Fahey",
+      "profile": "https://www.proformracing.com/trainer/49/richard-fahey",
+      "runs": 14,
+      "wins": 4,
+      "win_pct": "28.6%",
+      "placed": 7,
+      "place_pct": "50.0%",
+      "pl": 2.03,
+      "today": 2,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 28.6
+    },
+    {
+      "rank": 37,
+      "trainer": "Tom Symonds",
+      "profile": "https://www.proformracing.com/trainer/6821/tom-symonds",
+      "runs": 11,
+      "wins": 3,
+      "win_pct": "27.3%",
+      "placed": 5,
+      "place_pct": "45.5%",
+      "pl": 15.0,
+      "today": 2,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 27.3
+    },
+    {
+      "rank": 23,
+      "trainer": "Nicky Richards",
+      "profile": "https://www.proformracing.com/trainer/212/nicky-richards",
+      "runs": 15,
+      "wins": 4,
+      "win_pct": "26.7%",
+      "placed": 8,
+      "place_pct": "53.3%",
+      "pl": 7.5,
+      "today": 2,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 26.7
+    },
+    {
+      "rank": 12,
+      "trainer": "Chris Gordon",
+      "profile": "https://www.proformracing.com/trainer/4882/chris-gordon",
+      "runs": 20,
+      "wins": 5,
+      "win_pct": "25.0%",
+      "placed": 11,
+      "place_pct": "55.0%",
+      "pl": 10.75,
+      "today": 1,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 25.0
+    },
+    {
+      "rank": 13,
+      "trainer": "Scott Dixon",
+      "profile": "https://www.proformracing.com/trainer/4193/scott-dixon",
+      "runs": 21,
+      "wins": 5,
+      "win_pct": "23.8%",
+      "placed": 10,
+      "place_pct": "47.6%",
+      "pl": 13.75,
+      "today": 5,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 23.8
+    },
+    {
+      "rank": 3,
+      "trainer": "Andrew Balding",
+      "profile": "https://www.proformracing.com/trainer/3511/andrew-balding",
+      "runs": 34,
+      "wins": 8,
+      "win_pct": "23.5%",
+      "placed": 23,
+      "place_pct": "67.6%",
+      "pl": 5.75,
+      "today": 3,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 23.5
+    },
+    {
+      "rank": 26,
+      "trainer": "Charlie Johnston",
+      "profile": "https://www.proformracing.com/trainer/8862/charlie-johnston",
+      "runs": 18,
+      "wins": 4,
+      "win_pct": "22.2%",
+      "placed": 8,
+      "place_pct": "44.4%",
+      "pl": 13.0,
+      "today": 4,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 22.2
+    },
+    {
+      "rank": 28,
+      "trainer": "Joseph Patrick O'Brien",
+      "profile": "https://www.proformracing.com/trainer/8164/joseph-patrick-obrien",
+      "runs": 19,
+      "wins": 4,
+      "win_pct": "21.1%",
+      "placed": 10,
+      "place_pct": "52.6%",
+      "pl": 8.87,
+      "today": 1,
+      "sources": [
+        "proform"
+      ],
+      "hrn": null,
+      "win_pct_num": 21.1
+    }
+  ],
+  "counts": {
+    "races": 23,
+    "picks": 33,
+    "bets": 33,
+    "trainers": 13,
+    "staked": 1.98,
+    "pending": 33,
+    "non_runners": 0
+  },
+  "races": [
+    {
+      "time": "12:07",
+      "meeting": "Thurles",
+      "n": 19,
+      "race_id": "954359",
+      "name": "Molony Cup Handicap Chase",
+      "handicap": true,
+      "places": 5,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Labondance",
+          "odds": "14/1",
+          "trainer": "Emmet Mullins",
+          "wins": 3,
+          "runs": 10,
+          "win_pct": "30.0%",
+          "place_pct": "50.0%",
+          "pl": 20.5,
+          "today": 3,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 5,
+          "place_fraction": 0.2
+        },
+        {
+          "horse": "Vision De Maine",
+          "odds": "8/1",
+          "trainer": "Emmet Mullins",
+          "wins": 3,
+          "runs": 10,
+          "win_pct": "30.0%",
+          "place_pct": "50.0%",
+          "pl": 20.5,
+          "today": 3,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 5,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "12:42",
+      "meeting": "Thurles",
+      "n": 6,
+      "race_id": "954360",
+      "name": "Billy Harney Memorial Irish EBF Boreen Belle Mares Novice Hurdle (Listed)",
+      "handicap": false,
+      "places": 2,
+      "place_fraction": 0.25,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Cornelienne",
+          "odds": "5/1",
+          "trainer": "Joseph Patrick O'Brien",
+          "wins": 4,
+          "runs": 19,
+          "win_pct": "21.1%",
+          "place_pct": "52.6%",
+          "pl": 8.87,
+          "today": 1,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 2,
+          "place_fraction": 0.25
+        }
+      ]
+    },
+    {
+      "time": "12:50",
+      "meeting": "Haydock",
+      "n": 9,
+      "race_id": "954225",
+      "name": "Read Paul Townend's Betway Blog Handicap Hurdle",
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Saligo Bay",
+          "odds": "25/1",
+          "trainer": "Sam England",
+          "wins": 5,
+          "runs": 11,
+          "win_pct": "45.5%",
+          "place_pct": "63.6%",
+          "pl": 3.88,
+          "today": 2,
+          "sources": [
+            "proform",
+            "hrn"
+          ],
+          "hrn": {
+            "trainer": "Sam England",
+            "profile": "https://www.horseracing.net/trainers/sam-england",
+            "wins": 5,
+            "runs": 13,
+            "sr": 0.3846,
+            "win_pct": "38%",
+            "win_pct_num": 38.5
+          },
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        },
+        {
+          "horse": "Japetus",
+          "odds": "3/1",
+          "trainer": "Nicky Richards",
+          "wins": 4,
+          "runs": 15,
+          "win_pct": "26.7%",
+          "place_pct": "53.3%",
+          "pl": 7.5,
+          "today": 2,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "13:39",
+      "meeting": "Wolverhampton",
+      "n": 10,
+      "race_id": "954237",
+      "name": "AWC Finals Day - Newcastle 26th March Nursery",
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Wadacre Gabriel",
+          "odds": "8/1",
+          "trainer": "Charlie Johnston",
+          "wins": 4,
+          "runs": 18,
+          "win_pct": "22.2%",
+          "place_pct": "44.4%",
+          "pl": 13.0,
+          "today": 4,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        },
+        {
+          "horse": "Pressured",
+          "odds": "9/2",
+          "trainer": "Ed Dunlop",
+          "wins": 3,
+          "runs": 7,
+          "win_pct": "43%",
+          "place_pct": "",
+          "pl": null,
+          "today": 2,
+          "sources": [
+            "hrn"
+          ],
+          "hrn": {
+            "trainer": "Ed Dunlop",
+            "profile": "https://www.horseracing.net/trainers/ed-dunlop",
+            "wins": 3,
+            "runs": 7,
+            "sr": 0.4286,
+            "win_pct": "43%",
+            "win_pct_num": 42.9
+          },
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "13:52",
+      "meeting": "Thurles",
+      "n": 19,
+      "race_id": "954362",
+      "name": "William Hill Challenge Series Maiden Hurdle (Div 1)",
+      "handicap": false,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "It's Good To Talk",
+          "odds": "7/1",
+          "trainer": "Emmet Mullins",
+          "wins": 3,
+          "runs": 10,
+          "win_pct": "30.0%",
+          "place_pct": "50.0%",
+          "pl": 20.5,
+          "today": 3,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "14:00",
+      "meeting": "Haydock",
+      "n": 6,
+      "race_id": "954227",
+      "name": "Betway Mares' Novices' Hurdle (Listed) (Registered As The Abram Hurdle) (GBB Race)",
+      "handicap": false,
+      "places": 2,
+      "place_fraction": 0.25,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Highbourne Karisma",
+          "odds": "25/1",
+          "trainer": "Tom Symonds",
+          "wins": 3,
+          "runs": 11,
+          "win_pct": "27.3%",
+          "place_pct": "45.5%",
+          "pl": 15.0,
+          "today": 2,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 2,
+          "place_fraction": 0.25
+        }
+      ]
+    },
+    {
+      "time": "14:09",
+      "meeting": "Wolverhampton",
+      "n": 9,
+      "race_id": "954238",
+      "name": "AWC Season 14 Has Begun EBF Maiden Fillies' Stakes (GBB/GBBPlus Race)",
+      "handicap": false,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Alizette",
+          "odds": "6/1",
+          "trainer": "Andrew Balding",
+          "wins": 8,
+          "runs": 34,
+          "win_pct": "23.5%",
+          "place_pct": "67.6%",
+          "pl": 5.75,
+          "today": 3,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        },
+        {
+          "horse": "Mimas",
+          "odds": "10/1",
+          "trainer": "Andrew Balding",
+          "wins": 8,
+          "runs": 34,
+          "win_pct": "23.5%",
+          "place_pct": "67.6%",
+          "pl": 5.75,
+          "today": 3,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        },
+        {
+          "horse": "Stringalong",
+          "odds": "14/1",
+          "trainer": "Andrew Balding",
+          "wins": 8,
+          "runs": 34,
+          "win_pct": "23.5%",
+          "place_pct": "67.6%",
+          "pl": 5.75,
+          "today": 3,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        },
+        {
+          "horse": "Diablesa",
+          "odds": "5/1",
+          "trainer": "Charlie Johnston",
+          "wins": 4,
+          "runs": 18,
+          "win_pct": "22.2%",
+          "place_pct": "44.4%",
+          "pl": 13.0,
+          "today": 4,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "14:38",
+      "meeting": "Haydock",
+      "n": 8,
+      "race_id": "954228",
+      "name": "Betway Tommy Whittle Handicap Chase (GBB Race)",
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Fortunedefortunata",
+          "odds": "33/1",
+          "trainer": "Patrick Morris",
+          "wins": 4,
+          "runs": 14,
+          "win_pct": "28.6%",
+          "place_pct": "64.3%",
+          "pl": 11.5,
+          "today": 4,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "15:05",
+      "meeting": "Newcastle",
+      "n": 8,
+      "race_id": "954215",
+      "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Suddenly I See",
+          "odds": "4/1",
+          "trainer": "Charlie Johnston",
+          "wins": 4,
+          "runs": 18,
+          "win_pct": "22.2%",
+          "place_pct": "44.4%",
+          "pl": 13.0,
+          "today": 4,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        },
+        {
+          "horse": "Golspie",
+          "odds": "6/1",
+          "trainer": "Patrick Morris",
+          "wins": 4,
+          "runs": 14,
+          "win_pct": "28.6%",
+          "place_pct": "64.3%",
+          "pl": 11.5,
+          "today": 4,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "15:10",
+      "meeting": "Hereford",
+      "n": 13,
+      "race_id": "954236",
+      "name": "Hereford Festive Family Raceday 27th December 'Junior' NH Flat Race (GBB Race)",
+      "handicap": false,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Intakt",
+          "odds": "20/1",
+          "trainer": "Tom Symonds",
+          "wins": 3,
+          "runs": 11,
+          "win_pct": "27.3%",
+          "place_pct": "45.5%",
+          "pl": 15.0,
+          "today": 2,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "15:15",
+      "meeting": "Haydock",
+      "n": 7,
+      "race_id": "954229",
+      "name": "Betway Merry Christmas Everyone Handicap Hurdle",
+      "handicap": true,
+      "places": 2,
+      "place_fraction": 0.25,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Anglers Crag",
+          "odds": "4/1",
+          "trainer": "Nicky Richards",
+          "wins": 4,
+          "runs": 15,
+          "win_pct": "26.7%",
+          "place_pct": "53.3%",
+          "pl": 7.5,
+          "today": 2,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 2,
+          "place_fraction": 0.25
+        }
+      ]
+    },
+    {
+      "time": "15:19",
+      "meeting": "Wolverhampton",
+      "n": 9,
+      "race_id": "954240",
+      "name": "Midnite, A Next Generation Betting App Handicap",
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Alondra",
+          "odds": "12/1",
+          "trainer": "Scott Dixon",
+          "wins": 5,
+          "runs": 21,
+          "win_pct": "23.8%",
+          "place_pct": "47.6%",
+          "pl": 13.75,
+          "today": 5,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        },
+        {
+          "horse": "Prince Of Pillo",
+          "odds": "16/1",
+          "trainer": "Richard Fahey",
+          "wins": 4,
+          "runs": 14,
+          "win_pct": "28.6%",
+          "place_pct": "50.0%",
+          "pl": 2.03,
+          "today": 2,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "15:30",
+      "meeting": "Ascot",
+      "n": 15,
+      "race_id": "952077",
+      "name": "Festive Handicap Hurdle (Premier Handicap) (GBB Race)",
+      "handicap": true,
+      "places": 4,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Cosmic Connection",
+          "odds": "10/1",
+          "trainer": "Chris Gordon",
+          "wins": 5,
+          "runs": 20,
+          "win_pct": "25.0%",
+          "place_pct": "55.0%",
+          "pl": 10.75,
+          "today": 1,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 4,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "15:40",
+      "meeting": "Newcastle",
+      "n": 7,
+      "race_id": "954216",
+      "name": "AWC Finals Day At Newcastle 26th March Novice Stakes (GBB Race)",
+      "handicap": false,
+      "places": 2,
+      "place_fraction": 0.25,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Official",
+          "odds": "7/1",
+          "trainer": "Charlie Johnston",
+          "wins": 4,
+          "runs": 18,
+          "win_pct": "22.2%",
+          "place_pct": "44.4%",
+          "pl": 13.0,
+          "today": 4,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 2,
+          "place_fraction": 0.25
+        }
+      ]
+    },
+    {
+      "time": "15:55",
+      "meeting": "Wolverhampton",
+      "n": 8,
+      "race_id": "954241",
+      "name": "Midnite Built Different Handicap",
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Sandal's Song",
+          "odds": "3/1",
+          "trainer": "K R Burke",
+          "wins": 3,
+          "runs": 9,
+          "win_pct": "33.3%",
+          "place_pct": "77.8%",
+          "pl": 5.57,
+          "today": 2,
+          "sources": [
+            "proform",
+            "hrn"
+          ],
+          "hrn": {
+            "trainer": "K R Burke",
+            "profile": "https://www.horseracing.net/trainers/k-r-burke",
+            "wins": 4,
+            "runs": 11,
+            "sr": 0.3636,
+            "win_pct": "36%",
+            "win_pct_num": 36.4
+          },
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "16:45",
+      "meeting": "Newcastle",
+      "n": 5,
+      "race_id": "954218",
+      "name": "AWC Season 14 Has Begun Nursery",
+      "handicap": true,
+      "places": 2,
+      "place_fraction": 0.25,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Lady Blanche",
+          "odds": "8/1",
+          "trainer": "K R Burke",
+          "wins": 3,
+          "runs": 9,
+          "win_pct": "33.3%",
+          "place_pct": "77.8%",
+          "pl": 5.57,
+          "today": 2,
+          "sources": [
+            "proform",
+            "hrn"
+          ],
+          "hrn": {
+            "trainer": "K R Burke",
+            "profile": "https://www.horseracing.net/trainers/k-r-burke",
+            "wins": 4,
+            "runs": 11,
+            "sr": 0.3636,
+            "win_pct": "36%",
+            "win_pct_num": 36.4
+          },
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 2,
+          "place_fraction": 0.25
+        }
+      ]
+    },
+    {
+      "time": "17:00",
+      "meeting": "Wolverhampton",
+      "n": 13,
+      "race_id": "954243",
+      "name": "Make The Move To Midnite Handicap",
+      "handicap": true,
+      "places": 4,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Aurelune",
+          "odds": "10/1",
+          "trainer": "Richard Fahey",
+          "wins": 4,
+          "runs": 14,
+          "win_pct": "28.6%",
+          "place_pct": "50.0%",
+          "pl": 2.03,
+          "today": 2,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 4,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "17:15",
+      "meeting": "Newcastle",
+      "n": 8,
+      "race_id": "954219",
+      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap",
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Made All",
+          "odds": "12/1",
+          "trainer": "Sam England",
+          "wins": 5,
+          "runs": 11,
+          "win_pct": "45.5%",
+          "place_pct": "63.6%",
+          "pl": 3.88,
+          "today": 2,
+          "sources": [
+            "proform",
+            "hrn"
+          ],
+          "hrn": {
+            "trainer": "Sam England",
+            "profile": "https://www.horseracing.net/trainers/sam-england",
+            "wins": 5,
+            "runs": 13,
+            "sr": 0.3846,
+            "win_pct": "38%",
+            "win_pct_num": 38.5
+          },
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        },
+        {
+          "horse": "Bajan Bandit",
+          "odds": "10/1",
+          "trainer": "Patrick Morris",
+          "wins": 4,
+          "runs": 14,
+          "win_pct": "28.6%",
+          "place_pct": "64.3%",
+          "pl": 11.5,
+          "today": 4,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        },
+        {
+          "horse": "Tasever",
+          "odds": "8/1",
+          "trainer": "Patrick Morris",
+          "wins": 4,
+          "runs": 14,
+          "win_pct": "28.6%",
+          "place_pct": "64.3%",
+          "pl": 11.5,
+          "today": 4,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "meeting": "Wolverhampton",
+      "n": 10,
+      "race_id": "954244",
+      "name": "ARC 1M Bonus Handicap (Div 1)",
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Mister Moet",
+          "odds": "5/1",
+          "trainer": "Scott Dixon",
+          "wins": 5,
+          "runs": 21,
+          "win_pct": "23.8%",
+          "place_pct": "47.6%",
+          "pl": 13.75,
+          "today": 5,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "17:45",
+      "meeting": "Newcastle",
+      "n": 10,
+      "race_id": "954220",
+      "name": "All-Weather Championship Season 14 Has Begun Handicap",
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Chapman's Peak",
+          "odds": "7/2",
+          "trainer": "Ed Dunlop",
+          "wins": 3,
+          "runs": 7,
+          "win_pct": "43%",
+          "place_pct": "",
+          "pl": null,
+          "today": 2,
+          "sources": [
+            "hrn"
+          ],
+          "hrn": {
+            "trainer": "Ed Dunlop",
+            "profile": "https://www.horseracing.net/trainers/ed-dunlop",
+            "wins": 3,
+            "runs": 7,
+            "sr": 0.4286,
+            "win_pct": "43%",
+            "win_pct_num": 42.9
+          },
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "meeting": "Wolverhampton",
+      "n": 10,
+      "race_id": "954603",
+      "name": "ARC 1M Bonus Handicap (Div 2)",
+      "handicap": true,
+      "places": 3,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Candy Warhol",
+          "odds": "8/1",
+          "trainer": "Scott Dixon",
+          "wins": 5,
+          "runs": 21,
+          "win_pct": "23.8%",
+          "place_pct": "47.6%",
+          "pl": 13.75,
+          "today": 5,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 3,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "18:45",
+      "meeting": "Newcastle",
+      "n": 11,
+      "race_id": "954222",
+      "name": "Midnite Ain't Your Grandad's Bookie Handicap (Div 2)",
+      "handicap": true,
+      "places": 4,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Woolridge",
+          "odds": "3/1",
+          "trainer": "Scott Dixon",
+          "wins": 5,
+          "runs": 21,
+          "win_pct": "23.8%",
+          "place_pct": "47.6%",
+          "pl": 13.75,
+          "today": 5,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 4,
+          "place_fraction": 0.2
+        }
+      ]
+    },
+    {
+      "time": "19:15",
+      "meeting": "Newcastle",
+      "n": 13,
+      "race_id": "954602",
+      "name": "Midnite A Next Generation Betting App Handicap",
+      "handicap": true,
+      "places": 4,
+      "place_fraction": 0.2,
+      "place_source": "abc",
+      "picks": [
+        {
+          "horse": "Great Success",
+          "odds": "14/1",
+          "trainer": "Scott Dixon",
+          "wins": 5,
+          "runs": 21,
+          "win_pct": "23.8%",
+          "place_pct": "47.6%",
+          "pl": 13.75,
+          "today": 5,
+          "sources": [
+            "proform"
+          ],
+          "hrn": null,
+          "res": "",
+          "pos": 0,
+          "stake": 0.06,
+          "places": 4,
+          "place_fraction": 0.2
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "open": 5.61,
+    "now": 5.61,
+    "pl": 0.0,
+    "start": "2026-12-06",
+    "start_amt": 10.0,
+    "mode": "place-only"
+  }
+}
