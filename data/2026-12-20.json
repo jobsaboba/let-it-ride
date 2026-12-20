@@ -634,7 +634,7 @@
     "bets": 4,
     "trainers": 4,
     "staked": 0.24,
-    "pending": 4,
+    "pending": 2,
     "non_runners": 0
   },
   "races": [
@@ -671,8 +671,8 @@
             "win_pct": "67%",
             "win_pct_num": 66.7
           },
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.06,
           "places": 3,
           "place_fraction": 0.2
@@ -699,8 +699,8 @@
             "win_pct": "50%",
             "win_pct_num": 50.0
           },
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.06,
           "places": 3,
           "place_fraction": 0.2
@@ -784,8 +784,8 @@
   ],
   "bank": {
     "open": 5.69,
-    "now": 5.69,
-    "pl": 0.0,
+    "now": 5.79,
+    "pl": 0.1,
     "start": "2026-12-06",
     "start_amt": 10.0,
     "mode": "place-only"
