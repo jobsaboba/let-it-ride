@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-23",
+  "generated": "2026-12-23T05:00:03+00:00",
+  "source": "proformracing.com + horseracing.net",
+  "race_source": "sportinglife.com ABC Guide",
+  "proform_updated": "",
+  "proform_updated_date": "",
+  "proform_stale": true,
+  "abc_missing": true,
+  "hrn_missing": false,
+  "hrn_url": "https://www.horseracing.net/stats",
+  "rule": {
+    "window_days": 14,
+    "pl_min": 0.0,
+    "runners_today": true,
+    "stake_pct": 0.01,
+    "hrn_min_wins": 2,
+    "hrn_sr_gt": 0.33
+  },
+  "hot_trainers": [],
+  "hrn_hot": [],
+  "qualifiers": [],
+  "counts": {
+    "races": 0,
+    "picks": 0,
+    "bets": 0,
+    "trainers": 0,
+    "staked": 0,
+    "pending": 0,
+    "non_runners": 0
+  },
+  "races": [],
+  "bank": {
+    "open": 5.4,
+    "now": 5.4,
+    "pl": 0.0,
+    "start": "2026-12-06",
+    "start_amt": 10.0,
+    "mode": "place-only"
+  }
+}
