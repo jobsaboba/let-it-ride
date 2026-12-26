@@ -1117,7 +1117,7 @@
     "bets": 71,
     "trainers": 22,
     "staked": 3.55,
-    "pending": 13,
+    "pending": 4,
     "non_runners": 3
   },
   "races": [
@@ -3113,8 +3113,8 @@
             "win_pct": "50%",
             "win_pct_num": 50.0
           },
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.05,
           "places": 3,
           "place_fraction": 0.2
@@ -3146,7 +3146,7 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.05,
           "places": 3,
@@ -3174,8 +3174,8 @@
             "win_pct": "67%",
             "win_pct_num": 66.7
           },
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.05,
           "places": 3,
           "place_fraction": 0.2
@@ -3215,8 +3215,8 @@
             "win_pct": "67%",
             "win_pct_num": 66.7
           },
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.05,
           "places": 2,
           "place_fraction": 0.25
@@ -3248,8 +3248,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.05,
           "places": 2,
           "place_fraction": 0.25
@@ -3268,8 +3268,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.05,
           "places": 2,
           "place_fraction": 0.25
@@ -3310,8 +3310,8 @@
             "win_pct": "33%",
             "win_pct_num": 33.3
           },
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.05,
           "places": 3,
           "place_fraction": 0.2
@@ -3339,7 +3339,7 @@
             "win_pct": "80%",
             "win_pct_num": 80.0
           },
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.05,
           "places": 3,
@@ -3381,8 +3381,8 @@
             "win_pct": "33%",
             "win_pct_num": 33.3
           },
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.05,
           "places": 2,
           "place_fraction": 0.25
@@ -3506,8 +3506,8 @@
   ],
   "bank": {
     "open": 5.4,
-    "now": 4.55,
-    "pl": -0.85,
+    "now": 4.51,
+    "pl": -0.89,
     "start": "2026-12-06",
     "start_amt": 10.0,
     "mode": "place-only"
