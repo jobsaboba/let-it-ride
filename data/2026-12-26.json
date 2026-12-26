@@ -1114,11 +1114,11 @@
   "counts": {
     "races": 47,
     "picks": 74,
-    "bets": 74,
+    "bets": 73,
     "trainers": 22,
-    "staked": 3.7,
-    "pending": 74,
-    "non_runners": 0
+    "staked": 3.65,
+    "pending": 73,
+    "non_runners": 1
   },
   "races": [
     {
@@ -2416,9 +2416,9 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "NR",
           "pos": 0,
-          "stake": 0.05,
+          "stake": null,
           "places": 3,
           "place_fraction": 0.2
         },
