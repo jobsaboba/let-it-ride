@@ -979,7 +979,7 @@
     "bets": 47,
     "trainers": 18,
     "staked": 2.35,
-    "pending": 2,
+    "pending": 0,
     "non_runners": 1
   },
   "races": [
@@ -2425,8 +2425,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.05,
           "places": 3,
           "place_fraction": 0.2
@@ -2445,8 +2445,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.05,
           "places": 3,
           "place_fraction": 0.2
