@@ -979,7 +979,7 @@
     "bets": 47,
     "trainers": 18,
     "staked": 2.35,
-    "pending": 19,
+    "pending": 12,
     "non_runners": 1
   },
   "races": [
@@ -1856,8 +1856,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 4,
           "stake": 0.05,
           "places": 5,
           "place_fraction": 0.2
@@ -1884,8 +1884,8 @@
             "win_pct": "100%",
             "win_pct_num": 100.0
           },
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.05,
           "places": 5,
           "place_fraction": 0.2
@@ -1979,8 +1979,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.05,
           "places": 4,
           "place_fraction": 0.2
@@ -1999,7 +1999,7 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.05,
           "places": 4,
@@ -2019,8 +2019,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 2,
           "stake": 0.05,
           "places": 4,
           "place_fraction": 0.2
@@ -2060,8 +2060,8 @@
             "win_pct": "50%",
             "win_pct_num": 50.0
           },
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 4,
           "stake": 0.05,
           "places": 4,
           "place_fraction": 0.2
@@ -2093,8 +2093,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 15,
           "stake": 0.05,
           "places": 4,
           "place_fraction": 0.2
@@ -2456,8 +2456,8 @@
   ],
   "bank": {
     "open": 4.51,
-    "now": 3.76,
-    "pl": -0.75,
+    "now": 3.73,
+    "pl": -0.78,
     "start": "2026-12-06",
     "start_amt": 10.0,
     "mode": "place-only"
