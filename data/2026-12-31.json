@@ -935,7 +935,7 @@
     "bets": 59,
     "trainers": 17,
     "staked": 2.36,
-    "pending": 29,
+    "pending": 22,
     "non_runners": 1
   },
   "races": [
@@ -1775,8 +1775,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 11,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1795,8 +1795,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 12,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1815,8 +1815,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1835,7 +1835,7 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.04,
           "places": 3,
@@ -1868,8 +1868,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 10,
           "stake": 0.04,
           "places": 4,
           "place_fraction": 0.2
@@ -1901,7 +1901,7 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "LOSE",
           "pos": 0,
           "stake": 0.04,
           "places": 3,
@@ -1921,8 +1921,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -2568,8 +2568,8 @@
   ],
   "bank": {
     "open": 3.9,
-    "now": 3.85,
-    "pl": -0.05,
+    "now": 3.65,
+    "pl": -0.25,
     "start": "2026-12-06",
     "start_amt": 10.0,
     "mode": "place-only"
