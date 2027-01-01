@@ -993,11 +993,11 @@
   "counts": {
     "races": 35,
     "picks": 66,
-    "bets": 66,
+    "bets": 64,
     "trainers": 19,
-    "staked": 2.64,
-    "pending": 66,
-    "non_runners": 0
+    "staked": 2.56,
+    "pending": 52,
+    "non_runners": 2
   },
   "races": [
     {
@@ -1034,8 +1034,8 @@
             "win_pct": "33%",
             "win_pct_num": 33.3
           },
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1067,8 +1067,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1140,9 +1140,9 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "NR",
           "pos": 0,
-          "stake": 0.04,
+          "stake": null,
           "places": 3,
           "place_fraction": 0.2
         },
@@ -1202,8 +1202,8 @@
             "win_pct": "39%",
             "win_pct_num": 39.1
           },
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1222,8 +1222,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 5,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1242,8 +1242,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1271,8 +1271,8 @@
             "win_pct": "33%",
             "win_pct_num": 33.3
           },
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1304,8 +1304,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.04,
           "places": 2,
           "place_fraction": 0.25
@@ -1324,8 +1324,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.04,
           "places": 2,
           "place_fraction": 0.25
@@ -1357,8 +1357,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1377,8 +1377,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 7,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1406,8 +1406,8 @@
             "win_pct": "39%",
             "win_pct_num": 39.1
           },
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 6,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1439,8 +1439,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.04,
           "places": 2,
           "place_fraction": 0.25
@@ -2030,9 +2030,9 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "NR",
           "pos": 0,
-          "stake": 0.04,
+          "stake": null,
           "places": 5,
           "place_fraction": 0.2
         }
@@ -2979,8 +2979,8 @@
   ],
   "bank": {
     "open": 3.57,
-    "now": 3.57,
-    "pl": 0.0,
+    "now": 3.53,
+    "pl": -0.04,
     "start": "2026-12-06",
     "start_amt": 10.0,
     "mode": "place-only"
