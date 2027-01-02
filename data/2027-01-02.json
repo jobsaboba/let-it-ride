@@ -887,11 +887,11 @@
   "counts": {
     "races": 35,
     "picks": 58,
-    "bets": 58,
+    "bets": 56,
     "trainers": 14,
-    "staked": 2.32,
-    "pending": 58,
-    "non_runners": 0
+    "staked": 2.24,
+    "pending": 48,
+    "non_runners": 2
   },
   "races": [
     {
@@ -919,8 +919,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 8,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -952,9 +952,9 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "NR",
           "pos": 0,
-          "stake": 0.04,
+          "stake": null,
           "places": 3,
           "place_fraction": 0.2
         },
@@ -972,8 +972,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 16,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1005,8 +1005,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "WIN",
+          "pos": 1,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1025,8 +1025,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "PLACE",
+          "pos": 3,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1053,8 +1053,8 @@
             "win_pct": "33%",
             "win_pct_num": 33.3
           },
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 10,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -1119,8 +1119,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 3,
           "stake": 0.04,
           "places": 2,
           "place_fraction": 0.25
@@ -1152,9 +1152,9 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
+          "res": "NR",
           "pos": 0,
-          "stake": 0.04,
+          "stake": null,
           "places": 2,
           "place_fraction": 0.25
         },
@@ -1172,8 +1172,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 4,
           "stake": 0.04,
           "places": 2,
           "place_fraction": 0.25
@@ -1205,8 +1205,8 @@
             "proform"
           ],
           "hrn": null,
-          "res": "",
-          "pos": 0,
+          "res": "LOSE",
+          "pos": 9,
           "stake": 0.04,
           "places": 3,
           "place_fraction": 0.2
@@ -2657,8 +2657,8 @@
   ],
   "bank": {
     "open": 3.68,
-    "now": 3.68,
-    "pl": 0.0,
+    "now": 3.58,
+    "pl": -0.1,
     "start": "2026-12-06",
     "start_amt": 10.0,
     "mode": "place-only"
